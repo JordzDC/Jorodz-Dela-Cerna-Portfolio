@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jorodz Dela Cerna Portfolio</title>
+<meta name="description" content="Portfolio of Jorodz Dela Cerna, a BSIT student />
+
+<link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.min.css" />
+
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<header class="navbar">
+  <div class="container navbar-inner">
+    <a href="#hero" class="logo"><span class="dot"></span>Rodz.design</a>
+
+    <nav aria-label="Primary">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <i class="ri-sun-line icon-sun" aria-hidden="true"></i>
+        <i class="ri-moon-line icon-moon" aria-hidden="true"></i>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy" data-reveal>
+        <span class="eyebrow">Frame 01 — Hero </span>
+        <h1>
+          Hi, I'm <br / ><span class="accent">Jorodz Dela Cerna</span>.<br />
+        </h1>
+        <!-- EDIT HERE: Replace short introduction -->
+        <p class="lede">
+          I am a BSIT student at Davao del Norte State College. I am an aspiring graphic designer and willing to learn new things to prosper my skills.
+        </p>
+        <div class="btn-row">
+          <a href="#projects" class="btn btn--primary">View Projects <i class="ri-arrow-right-up-line"></i></a>
+          <!-- EDIT HERE: Point this at your real resume file once uploaded -->
+          <a href="assets/resume/resume-placeholder.txt" download class="btn btn--ghost">Download Resume <i class="ri-download-2-line"></i></a>
+          <a href="#contact" class="btn btn--ghost">Contact Me <i class="ri-mail-line"></i></a>
+        </div>
+
+        <div class="hero-meta">
+          <div><strong>2+</strong>Years designing</div>
+          <div><strong>5</strong>Projects completed</div>
+          <div><strong>3</strong>Org leadership roles</div>
+        </div>
+      </div>
+
+      <div class="hero-canvas" data-reveal data-reveal-delay="1">
+        <div class="hud hud--coords">X: 214 &nbsp; Y: 88 &nbsp; <span>W: 640 · H: 800</span></div>
+        <!-- EDIT HERE: Replace your profile picture -->
+        <img src="assets/images/profile.jpg" alt="Portrait of Alex Rivera" width="640" height="800" />
+        <div class="hud hud--layer"><span class="cursor-dot"></span> Layer: Portrait.png</div>
+        <div class="hud hud--cursor"><i class="ri-cursor-fill"></i> Rodz is designing…</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container about-grid">
+      <div class="about-copy" data-reveal>
+        <span class="eyebrow">Frame 02 — About</span>
+        <h2>I'm passionate about designing calm, usable UIs.</h2>
+        <p>
+          I am a BSIT student who at first didn't wish to be an information technology student. As time goes by, I started to like this program and started to create things in line with the requirements of this program. 
+        </p>
+        <p>
+          Since then I've gain new friends and colleagues wherein I create great collaborations with them and achieve things that we have never expected.
+        </p>
+        <p>
+          Right now I'm focused on finishing this degree and someday be succesfull in this field. One of the path that I am planning to follow is the design and creatives field.
+        </p>
+      </div>
+
+      <div data-reveal data-reveal-delay="1">
+        <div class="stat-grid">
+          <div class="stat-cell"><div class="num">2+</div><div class="label">Years Designing</div></div>
+          <div class="stat-cell"><div class="num">5</div><div class="label">Projects Completed</div></div>
+          <div class="stat-cell"><div class="num">3</div><div class="label">Leadership Roles</div></div>
+        </div>
+        <div class="btn-row" style="margin-top:1.5rem;">
+          <a href="#projects" class="btn btn--ghost btn--sm">Learn more about my work <i class="ri-arrow-right-line"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <br/><br/>
+  <section id="projects">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Frame 03 — Projects</span>
+        <h2>Selected work</h2>
+        <p>These are the projects that I have completed throughout my college journey.</p>
+      </div>
+
+      <div class="project-grid">
+
+        <!-- EDIT HERE: Add your project -->
+        <article class="project-card frame selectable" data-reveal>
+          <div class="project-media">
+            <img src="assets/images/project-01.jpg" alt="1st project" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <h3>Love Byte Short Film</h3>
+            <p>I directed a short film as a final requirment for our major subject in 2024.</p>
+            <div class="tag-row">
+              <span class="tag">Directing</span><span class="tag">Leadership</span><span class="tag">Creatives</span>
+            </div>
+            <div class="project-links">
+              <a href="https://drive.google.com/file/d/1W3Osj_ddlLx0fZnvl4kP5_uz2Hb0i4-W/view?usp=sharing">View Poster</a>
+              <a href="https://drive.google.com/file/d/1bMCQRl4uGhAvvkE20XwiokmGjbpC2tVv/view?usp=sharing">Watch Movie</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card frame selectable" data-reveal data-reveal-delay="1">
+          <div class="project-media">
+            <img src="assets/images/project-02.png" alt="2nd project" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <h3>PhilHealth Website Redesign</h3>
+            <p>This is the activity we have in HCI. Redesigning the PhilHealth Website, applying all of the fundamentals we have learned</p>
+            <div class="tag-row">
+              <span class="tag">Figma</span><span class="tag">UI Design</span><span class="tag">User Experience</span>
+            </div>
+            <div class="project-links">
+              <a href="https://www.figma.com/proto/S7K7bFyz1hg0gHjznCrGic/PhilHealth?node-id=88-408&t=Xt2R8H4EWouYYH46-1">View Prototype</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card frame selectable" data-reveal data-reveal-delay="2">
+          <div class="project-media">
+            <img src="assets/images/project-03.png" alt="3rd project" loading="lazy" />
+          </div>
+          <div class="project-body">
+            <h3>TURO Startup UI Design</h3>
+            <p>I design a user interface for our startup idea named TURO. This is a combined project in HCI and Technopreneurship.</p>
+            <div class="tag-row">
+              <span class="tag">Figma</span><span class="tag">UI Design</span><span class="tag">User Experience</span>
+            </div>
+            <div class="project-links">
+              <a href="https://www.figma.com/proto/faOYNuEvXHbZWXeJhMn9rM/TURO_Application?node-id=200-47&t=onr9LQnxB5tPaF2U-1">View Prototype</a>
+            </div>
+          </div>
+        </article>
+
+        
+
+      </div>
+    </div>
+  </section>
+
+  <br/><br/>
+  <section id="certificates">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Frame 04 — Certificates</span>
+        <h2>Certificates &amp; Awards</h2>
+      </div>
+
+      <div class="cert-grid">
+        <div class="cert-card frame selectable" data-reveal>
+          <div class="cert-thumb"><img src="assets/certificates/IntroductionToNetworksCert.png" alt="certificate" loading="lazy" /></div>
+          <div class="cert-body">
+            <h4>Introuction to Networks Certificate</h4>
+            <p class="cert-org">Cisco Networking Academy</p>
+            <p class="cert-date">Issued June 2025</p>
+            <a href="https://drive.google.com/file/d/1U1GbkXWMDEqYuxk3Riv1S0iIANlnuKyl/view?usp=sharing" class="btn btn--ghost btn--sm">View Certificate <i class="ri-arrow-right-up-line"></i></a>
+          </div>
+        </div>
+
+        <div class="cert-card frame selectable" data-reveal data-reveal-delay="1">
+          <div class="cert-thumb"><img src="assets/certificates/champion.jpg" alt="champion certificate" loading="lazy" /></div>
+          <div class="cert-body">
+            <h4>Level App 3.0 Overall Champion</h4>
+            <p class="cert-org">Pitching Competition</p>
+            <p class="cert-date">Issued May 2026</p>
+            <a href="https://drive.google.com/file/d/1GatphFXzgkHPA44o7rDGJYf5QtEzN1na/view?usp=drive_link" class="btn btn--ghost btn--sm">View Certificate <i class="ri-arrow-right-up-line"></i></a>
+          </div>
+        </div>
+
+        <div class="cert-card frame selectable" data-reveal data-reveal-delay="2">
+          <div class="cert-thumb"><img src="assets/certificates/presentor.jpg" alt="Best Presentor" loading="lazy" /></div>
+          <div class="cert-body">
+            <h4>Level App 3.0 Best Presentor</h4>
+            <p class="cert-org">Pitching Competition</p>
+            <p class="cert-date">Issued May 2026</p>
+            <a href="https://drive.google.com/file/d/1vpOz-2dnHrAuZL0AvkTBzDzOY1je6Bbf/view?usp=drive_link" class="btn btn--ghost btn--sm">View Certificate <i class="ri-arrow-right-up-line"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <br/><br/>
+  <section id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info" data-reveal>
+        <span class="eyebrow">Frame 05 — Contact</span>
+        <h2>Willing to Learn More</h2>
+        <p>I am open to being mentored by experienced professionals. I am willing to learn new things.</p>
+
+        <div class="contact-list">
+          <a href="mailto:delacerna.jorodz@dnsc.edu.ph"><i class="ri-mail-line"></i> delacerna.jorodz@dnsc.edu.ph</a>
+          <a href="tel:+639919258946"><i class="ri-phone-line"></i> +63 991 925 8946</a>
+          <a href="https://www.facebook.com/jorodz.dela.cerna/" target="_blank" rel="noopener"><i class="ri-facebook-circle-line"></i> facebook.com/jorodz.dela.cerna</a>
+          <a href="#"><i class="ri-map-pin-line"></i> New Corela, Davao del Norte, Philippines</a>
+        </div>
+      </div>
+
+      <form class="contact-form frame" id="contactForm" data-reveal data-reveal-delay="1">
+        <div class="frame-tag frame-tag--signal">Say hello</div>
+        <div class="field">
+          <label for="cf-name">Name</label>
+          <input type="text" id="cf-name" name="name" required autocomplete="name" />
+        </div>
+        <div class="field">
+          <label for="cf-email">Email</label>
+          <input type="email" id="cf-email" name="email" required autocomplete="email" />
+        </div>
+        <div class="field">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary">Send Message <i class="ri-send-plane-line"></i></button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <small>&copy; <span id="year"></span> Jorodz Dela Cerna. Built frame by frame.</small>
+    <div class="footer-socials">
+      <a href="https://www.facebook.com/jorodz.dela.cerna/" target="_blank" rel="noopener" aria-label="Facebook"><i class="ri-facebook-circle-line"></i></a>
+      <a href="https://www.instagram.com/rodzzzz_sleepyhead/" target="_blank" rel="noopener" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+      <a href="mailto:delacerna.jorodz@dnsc.edu.ph" aria-label="Email"><i class="ri-mail-line"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
